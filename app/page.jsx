@@ -3,8 +3,9 @@ export default function HomePage() {
     <main>
       <div className="notice">
         <h1>
-          SITE DESATIVADO. UTILIZE A EXTENSÃO DE OCR DISPONIBILIZADA EM NOSSA
-          PASTA COMPARTILHADA (DISCO G:)
+          <span className="deactivated-label">SITE DESATIVADO:</span>{" "}
+          UTILIZE A EXTENSÃO DE OCR DISPONIBILIZADA EM NOSSA PASTA COMPARTILHADA
+          (DISCO G:)
         </h1>
         <p className="extension-path">
           <svg

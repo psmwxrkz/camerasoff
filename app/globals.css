@@ -46,6 +46,10 @@ h1 {
   text-wrap: balance;
 }
 
+.deactivated-label {
+  color: #ff5555;
+}
+
 .extension-path {
   display: flex;
   width: 100%;
