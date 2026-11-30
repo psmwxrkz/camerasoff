@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  background: #121416;
+  color: #f5f4f0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+main {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-items: center;
+  padding: 2rem;
+}
+
+.notice {
+  display: flex;
+  width: min(100%, 56rem);
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+h1 {
+  width: 100%;
+  margin: 0;
+  font-size: clamp(1.4rem, 4vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.045em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.deactivated-label {
+  color: #ff5555;
+}
+
+.extension-path {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.55rem;
+  margin: 0;
+  color: #b8b8b5;
+  font-size: clamp(0.75rem, 1.15vw, 0.9rem);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.extension-path svg {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 1rem;
+  margin-top: 0.12em;
+}
+
+.extension-path span {
+  min-width: 0;
+}
